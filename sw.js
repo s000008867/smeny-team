@@ -1,5 +1,5 @@
 // Офлайн-работа: сохраняем приложение в кэш и открываем его без интернета.
-const CACHE = "smeny-7f409dc";
+const CACHE = "smeny-526b5b8";
 // "./" и index.html — одна и та же страница, качаем её один раз
 const SHELL = ["index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
